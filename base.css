@@ -1,0 +1,41 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: hsl(163, 6%, 77%);
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: #e0eba4;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: #f0d0f1;
+    padding: 10px 20px 0px;
+}
+.header {
+    background-image: url('../PROJETO\ CATCAFE\ TIKIM/header2.jpg')     
+    background-position center center;
+    min-height: 0%;
+}
+.content {
+    font-family: 'Cambria', serif;
+    font-style: cambria;
+    background-color: #ffd4db;
+    min-height: 300px;
+    padding: 20px;
+}
+.footer {
+    background-color: #01d890;
+    min-height: 150px;
+}
